@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test | Home</title>
+  <meta name="description" content="Home page of the Test project.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">Test</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#status">Status</a>
+      <a href="https://github.com/NileshRaut-dev/test" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Home test page</p>
+      <h1>It works.</h1>
+      <p class="lead">
+        This is the home page of the Test project. If you can read this,
+        the page is being served correctly.
+      </p>
+      <a class="button" href="#status">Run the page check</a>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        A plain static page: one HTML file, one stylesheet and one small script.
+        There is no build step and nothing to install.
+      </p>
+    </section>
+
+    <section id="status">
+      <h2>Status</h2>
+      <ul class="checks">
+        <li><span class="dot ok"></span>HTML loaded</li>
+        <li><span class="dot" id="css-dot"></span>Stylesheet loaded</li>
+        <li><span class="dot" id="js-dot"></span><span id="js-text">JavaScript not running</span></li>
+      </ul>
+      <p class="muted" id="loaded-at"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Test project home page</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
