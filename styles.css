@@ -50,6 +50,17 @@ a {
   border-bottom: 1px solid var(--border);
 }
 
+.site-header nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.site-header nav a[aria-current="page"] {
+  color: var(--fg);
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .brand {
   font-weight: 700;
   color: var(--fg);
