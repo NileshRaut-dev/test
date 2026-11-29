@@ -2,6 +2,9 @@
 
 https://github.com/NileshRaut-dev/test
 
-## Home page
+## Pages
 
-The home page is a static site with no build step. Open `index.html` in a browser.
+The site is static with no build step. Open any page in a browser.
+
+- `index.html`: home page
+- `about.html`: about page
